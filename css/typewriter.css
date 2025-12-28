@@ -1,0 +1,156 @@
+/**
+ * EM-Typewriter - Core Styles
+ * https://github.com/iamthearsh/EM-Typewriter
+ */
+
+/* ===== Base Typewriter Styles ===== */
+.typewriter {
+    display: inline;
+    font-family: inherit;
+    position: relative;
+    min-width: 1ch;
+}
+
+/* ===== Cursor Animation ===== */
+@keyframes blink-caret {
+
+    0%,
+    100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: currentColor;
+    }
+}
+
+.typewriter-cursor {
+    border-right: 0.12em solid currentColor;
+    padding-right: 0.15em;
+}
+
+/* Blinking cursor when not typing */
+.typewriter-cursor:not(.typing) {
+    animation: blink-caret 1s step-end infinite;
+}
+
+/* Solid cursor while typing */
+.typewriter-cursor.typing {
+    border-color: currentColor;
+    animation: none;
+}
+
+/* No cursor (after complete or disabled) */
+.typewriter.no-cursor,
+.typewriter-cursor.no-cursor {
+    border-right: none;
+    animation: none;
+    padding-right: 0;
+}
+
+/* ===== Size Variants ===== */
+.typewriter-large {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.typewriter-xl {
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+.typewriter-sm {
+    font-size: 0.875rem;
+}
+
+/* ===== Color Variants ===== */
+.typewriter-accent {
+    color: #007FFF;
+    font-weight: 600;
+}
+
+.typewriter-gradient {
+    background: linear-gradient(90deg, #667eea, #764ba2, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+
+.typewriter-gradient.typewriter-cursor {
+    border-right-color: #667eea;
+}
+
+/* ===== Branding Presets ===== */
+.typewriter-prefix {
+    color: #93c5fd;
+    font-weight: 500;
+    margin-right: 0.25em;
+}
+
+.typewriter-brand {
+    color: #007FFF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.typewriter-brand:hover {
+    text-shadow: 0 0 10px rgba(0, 127, 255, 0.5),
+        0 0 20px rgba(0, 127, 255, 0.3);
+}
+
+/* ===== Agency Branding Container ===== */
+.agency-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    transition: transform 0.3s ease;
+}
+
+.agency-brand:hover {
+    transform: translateY(-2px);
+}
+
+/* ===== Dark Theme ===== */
+.typewriter-dark {
+    color: #e2e8f0;
+}
+
+.typewriter-dark.typewriter-cursor {
+    border-right-color: #60a5fa;
+}
+
+/* ===== Glow Effect ===== */
+.typewriter-glow {
+    text-shadow: 0 0 10px currentColor,
+        0 0 20px currentColor,
+        0 0 30px currentColor;
+}
+
+/* ===== Custom Cursor Colors ===== */
+.typewriter-cursor-blue {
+    border-right-color: #007FFF !important;
+}
+
+.typewriter-cursor-green {
+    border-right-color: #22c55e !important;
+}
+
+.typewriter-cursor-purple {
+    border-right-color: #a855f7 !important;
+}
+
+.typewriter-cursor-pink {
+    border-right-color: #ec4899 !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .typewriter-large {
+        font-size: 1.75rem;
+    }
+
+    .typewriter-xl {
+        font-size: 2.25rem;
+    }
+}

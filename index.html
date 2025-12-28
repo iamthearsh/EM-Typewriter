@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EM-Typewriter - Beautiful Typewriter Effect Library</title>
+    <meta name="description"
+        content="Lightweight, customizable typewriter effect library. Vanilla JS, no dependencies. Perfect for hero sections, branding, and landing pages.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/typewriter.css">
+    <link rel="stylesheet" href="css/demo.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">⚡ Lightweight • Zero Dependencies • Beautiful</div>
+            <h1>
+                <span class="typewriter"
+                    data-words='["EM-Typewriter", "Beautiful Text", "Easy to Use", "Fully Customizable"]'
+                    data-speed="80" data-delay="2000" data-cursor="true" data-loop="true"></span>
+            </h1>
+            <p class="subtitle">Create stunning typewriter effects in seconds. Just add a class and data attributes.</p>
+            <div class="hero-buttons">
+                <a href="#demos" class="btn btn-primary">View Demos ↓</a>
+                <a href="https://github.com/iamthearsh/EM-Typewriter" class="btn btn-secondary">GitHub →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start -->
+    <section class="section" id="quickstart">
+        <div class="container">
+            <h2>Quick Start</h2>
+            <div class="code-block">
+                <pre><code>&lt;!-- 1. Include the CSS --&gt;
+&lt;link rel="stylesheet" href="css/typewriter.css"&gt;
+
+&lt;!-- 2. Add the markup --&gt;
+&lt;span class="typewriter" 
+      data-words='["Hello", "World", "Typewriter"]'
+      data-speed="100"
+      data-loop="true"&gt;&lt;/span&gt;
+
+&lt;!-- 3. Include the JS --&gt;
+&lt;script src="js/typewriter.js"&gt;&lt;/script&gt;</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="section dark" id="demos">
+        <div class="container">
+            <h2>Live Demos</h2>
+
+            <!-- Demo 1: Basic Loop -->
+            <div class="demo-card">
+                <h3>🔄 Looping Text</h3>
+                <div class="demo-preview">
+                    <span class="typewriter typewriter-large"
+                        data-words='["Developer", "Designer", "Creator", "Innovator"]' data-speed="100"
+                        data-delay="1500" data-loop="true"></span>
+                </div>
+                <p class="demo-desc">Cycles through multiple words continuously.</p>
+            </div>
+
+            <!-- Demo 2: Type Once -->
+            <div class="demo-card">
+                <h3>✨ Type Once</h3>
+                <div class="demo-preview">
+                    <span>Welcome to </span>
+                    <span class="typewriter typewriter-accent" data-words='["Digital Marketing Blue"]' data-speed="80"
+                        data-once="true"></span>
+                </div>
+                <p class="demo-desc">Types once and stops. Perfect for branding.</p>
+            </div>
+
+            <!-- Demo 3: Custom Colors -->
+            <div class="demo-card">
+                <h3>🎨 Custom Colors</h3>
+                <div class="demo-preview">
+                    <span class="typewriter typewriter-gradient" data-words='["Gradient", "Rainbow", "Colorful"]'
+                        data-speed="120" data-loop="true"></span>
+                </div>
+                <p class="demo-desc">Apply any color or gradient you want.</p>
+            </div>
+
+            <!-- Demo 4: Slow & Dramatic -->
+            <div class="demo-card">
+                <h3>🎬 Slow & Dramatic</h3>
+                <div class="demo-preview">
+                    <span class="typewriter typewriter-xl" data-words='["Cinematic", "Dramatic", "Elegant"]'
+                        data-speed="200" data-delay="3000" data-loop="true"></span>
+                </div>
+                <p class="demo-desc">Slower typing for impactful reveals.</p>
+            </div>
+
+            <!-- Demo 5: No Cursor -->
+            <div class="demo-card">
+                <h3>👻 No Cursor</h3>
+                <div class="demo-preview">
+                    <span class="typewriter" data-words='["Clean", "Minimal", "Simple"]' data-speed="100"
+                        data-cursor="false" data-loop="true"></span>
+                </div>
+                <p class="demo-desc">Hide the cursor for a cleaner look.</p>
+            </div>
+
+            <!-- Demo 6: Agency Branding -->
+            <div class="demo-card agency-demo">
+                <h3>🏢 Agency Branding</h3>
+                <div class="demo-preview agency-brand">
+                    <span class="typewriter typewriter-prefix" data-words='["Crafted by", "Designed by", "Powered by"]'
+                        data-speed="80" data-delay="1500" data-loop="true"></span>
+                    <span class="typewriter typewriter-brand" data-words='["Digital Marketing Blue"]' data-speed="100"
+                        data-once="true"></span>
+                </div>
+                <p class="demo-desc">Perfect for footer agency credits.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Reference -->
+    <section class="section" id="api">
+        <div class="container">
+            <h2>API Reference</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>Attribute</th>
+                        <th>Type</th>
+                        <th>Default</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>data-words</code></td>
+                        <td>JSON Array</td>
+                        <td><code>["Hello"]</code></td>
+                        <td>Array of words to cycle through</td>
+                    </tr>
+                    <tr>
+                        <td><code>data-speed</code></td>
+                        <td>Number</td>
+                        <td><code>100</code></td>
+                        <td>Typing speed in milliseconds</td>
+                    </tr>
+                    <tr>
+                        <td><code>data-delay</code></td>
+                        <td>Number</td>
+                        <td><code>2000</code></td>
+                        <td>Pause between words</td>
+                    </tr>
+                    <tr>
+                        <td><code>data-loop</code></td>
+                        <td>Boolean</td>
+                        <td><code>false</code></td>
+                        <td>Loop through words</td>
+                    </tr>
+                    <tr>
+                        <td><code>data-once</code></td>
+                        <td>Boolean</td>
+                        <td><code>false</code></td>
+                        <td>Type once and stop (no delete)</td>
+                    </tr>
+                    <tr>
+                        <td><code>data-cursor</code></td>
+                        <td>Boolean</td>
+                        <td><code>true</code></td>
+                        <td>Show blinking cursor</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>
+                <span class="typewriter typewriter-prefix"
+                    data-words='["Made with ❤️ by", "Created by", "Open source by"]' data-speed="80"
+                    data-loop="true"></span>
+                <a href="https://github.com/iamthearsh" class="typewriter typewriter-brand" data-words='["Emrys"]'
+                    data-once="true"></a>
+            </p>
+            <p class="copyright">MIT License • Free to use</p>
+        </div>
+    </footer>
+
+    <script src="js/typewriter.js"></script>
+</body>
+
+</html>
